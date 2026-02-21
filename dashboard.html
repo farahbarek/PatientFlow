@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="card shadow">
+    <div class="card-body text-center">
+        <h3>Total Patients</h3>
+        <h1 class="display-4">{{ total_patients }}</h1>
+    </div>
+</div>
+
+<a href="{% url 'patient_list' %}" class="btn btn-primary mt-4">
+    Manage Patients
+</a>
+
+{% endblock %}

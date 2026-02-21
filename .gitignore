@@ -1,0 +1,80 @@
+# .gitignore - Fichiers à ignorer par Git
+
+# Bases de données
+db.sqlite3
+*.db
+*.sqlite
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE et éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Fichiers de système d'exploitation
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Fichiers de test et couverture
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Fichiers de configuration sensibles
+.env
+.env.local
+secrets.py
+config/secrets/
+
+# Cache et fichiers temporaires
+*.cache
+*.log
+*.pot
+temp/
+tmp/
+
+# Fichiers compilés Django
+*.pyc
+.django_cache/
+
+# Node.js (si tu utilises npm par la suite)
+node_modules/
+npm-debug.log

@@ -1,0 +1,7 @@
+# Dépendances du projet PatientFlow
+
+# Framework Web
+Django==6.0.2
+
+# Utilitaires
+pip>=23.0
